@@ -7,4 +7,6 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
 <style>html,body{margin:0;height:100%;overflow:hidden}iframe{border:0;width:100%;height:100%}</style>
-<iframe src="https://script.google.com/macros/s/AKfycbzGfd7GggBGM4QINhKkRsruTj-oUipTEFKSUCW99-rnMmNQf45bmzGQkwbfRBlW6SCA3w/exec" allow="camera; clipboard-write"></iframe>
+<div id="m" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#fff;color:#0f766e;font:600 16px sans-serif"><img src="icon-192.png" width="96" height="96" alt="" style="border-radius:20px"><div style="width:32px;height:32px;border:4px solid #cbd5e1;border-top-color:#0f766e;border-radius:50%;animation:p 1s linear infinite"></div>Memuat SPD Puskesmas Juwiring...</div>
+<style>@keyframes p{to{transform:rotate(360deg)}}</style>
+<iframe src="https://script.google.com/macros/s/AKfycbzGfd7GggBGM4QINhKkRsruTj-oUipTEFKSUCW99-rnMmNQf45bmzGQkwbfRBlW6SCA3w/exec" allow="camera; clipboard-write" onload="document.getElementById('m').style.display='none'"></iframe>
